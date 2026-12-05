@@ -13,8 +13,12 @@ struct SettingsView: View {
         //TODO: Use a TabView
         TabView{
             Tab("General", systemImage: "gear"){
-                Text("Hohoho, it's me, lancer!")
-                Text("Treat me like one of your ITEMs")
+                Text("Come follow me into the dark")
+                Text("With your heart as the ark")
+                Text("Which shall shine you the way")
+            }
+            Tab("Specific", systemImage: "cat"){
+                Text("waiting for something to happen?")
             }
         }
         .scenePadding()
