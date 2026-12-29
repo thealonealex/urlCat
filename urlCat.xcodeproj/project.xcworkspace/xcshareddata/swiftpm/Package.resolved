@@ -1,5 +1,5 @@
 {
-  "originHash" : "7f209c4f01063481c1d23d3c18db2af0e46e838bdfbfa8d190e9b5a41197018d",
+  "originHash" : "e9fde5ca6130c65fc48a5423a1805071d7fad4a1c66239def0b087c2aacbbd3e",
   "pins" : [
     {
       "identity" : "onpasteboardchange",
@@ -8,6 +8,15 @@
       "state" : {
         "branch" : "main",
         "revision" : "56da3a9f6be340698f4516b25dda09cff952214a"
+      }
+    },
+    {
+      "identity" : "sf-giant",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/edwardsanchez/sf-giant.git",
+      "state" : {
+        "revision" : "9085ffe7b100e16416363bd3b8527825b9064bc8",
+        "version" : "1.0.0"
       }
     }
   ],

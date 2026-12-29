@@ -10,7 +10,7 @@ import OnPasteboardChange
 
 struct MenubarView: View {
     @Environment(\.openSettings) private var openSettings
-    @State var cleaningEnabled:Bool = true
+    @Binding var cleaningEnabled:Bool
     let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String
     let pasteboard = NSPasteboard.general
     let cleanList:[String] = ["si", "stkn", "utm_source"]
@@ -56,5 +56,6 @@ struct MenubarView: View {
 }
 
 #Preview {
-    MenubarView()
+    @State var bool = true
+    MenubarView(cleaningEnabled: $bool)
 }

@@ -6,16 +6,20 @@
 //
 
 import SwiftUI
+import SFGiant
 
 @main
 struct urlCatApp: App {
     @State
     var toggleState:Bool = true
     var body: some Scene {
-        
-        MenuBarExtra("Utility App", systemImage: "sparkle.text.clipboard") {
-               MenubarView()
+        MenuBarExtra {
+            MenubarView(cleaningEnabled: $toggleState)
+        } label: {
+            SFGiant(toggleState ? SFName(.clipboard(container: .wand.and.sparkles).fill) : SFName(.clipboard(container: .wand.and.sparkles).slash.fill))
+                .contentTransition(.symbolEffect(.replace))
         }
+
         Settings{
             SettingsView()
         }

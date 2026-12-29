@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		FA0B029F30E455580092D136 /* SFGiant in Frameworks */ = {isa = PBXBuildFile; productRef = FA0B029E30E455580092D136 /* SFGiant */; };
+		FA0B02A130E455580092D136 /* SFGiantRoundedFont in Frameworks */ = {isa = PBXBuildFile; productRef = FA0B02A030E455580092D136 /* SFGiantRoundedFont */; };
 		FA92169A304F40C500300B2A /* OnPasteboardChange in Frameworks */ = {isa = PBXBuildFile; productRef = FA921699304F40C500300B2A /* OnPasteboardChange */; };
 /* End PBXBuildFile section */
 
@@ -56,6 +58,8 @@
 			isa = PBXFrameworksBuildPhase;
 			files = (
 				FA92169A304F40C500300B2A /* OnPasteboardChange in Frameworks */,
+				FA0B029F30E455580092D136 /* SFGiant in Frameworks */,
+				FA0B02A130E455580092D136 /* SFGiantRoundedFont in Frameworks */,
 			);
 		};
 		FA68AF7E304EDC2700B1F2CC /* Frameworks */ = {
@@ -104,12 +108,17 @@
 			);
 			buildRules = (
 			);
+			dependencies = (
+				FA0B02A330E456F10092D136 /* PBXTargetDependency */,
+			);
 			fileSystemSynchronizedGroups = (
 				FA68AF76304EDC2600B1F2CC /* urlCat */,
 			);
 			name = urlCat;
 			packageProductDependencies = (
 				FA921699304F40C500300B2A /* OnPasteboardChange */,
+				FA0B029E30E455580092D136 /* SFGiant */,
+				FA0B02A030E455580092D136 /* SFGiantRoundedFont */,
 			);
 			productName = urlCat;
 			productReference = FA68AF74304EDC2600B1F2CC /* urlCat.app */;
@@ -191,6 +200,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				FA921698304F40C500300B2A /* XCRemoteSwiftPackageReference "OnPasteboardChange" */,
+				FA0B029D30E455580092D136 /* XCRemoteSwiftPackageReference "sf-giant" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = FA68AF75304EDC2600B1F2CC /* Products */;
@@ -241,6 +251,10 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		FA0B02A330E456F10092D136 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			productRef = FA0B02A230E456F10092D136 /* SFGiantBaker */;
+		};
 		FA68AF83304EDC2700B1F2CC /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = FA68AF73304EDC2600B1F2CC /* urlCat */;
@@ -560,6 +574,14 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		FA0B029D30E455580092D136 /* XCRemoteSwiftPackageReference "sf-giant" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/edwardsanchez/sf-giant.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
 		FA921698304F40C500300B2A /* XCRemoteSwiftPackageReference "OnPasteboardChange" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/kyle-n/OnPasteboardChange";
@@ -571,6 +593,21 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		FA0B029E30E455580092D136 /* SFGiant */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA0B029D30E455580092D136 /* XCRemoteSwiftPackageReference "sf-giant" */;
+			productName = SFGiant;
+		};
+		FA0B02A030E455580092D136 /* SFGiantRoundedFont */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA0B029D30E455580092D136 /* XCRemoteSwiftPackageReference "sf-giant" */;
+			productName = SFGiantRoundedFont;
+		};
+		FA0B02A230E456F10092D136 /* SFGiantBaker */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA0B029D30E455580092D136 /* XCRemoteSwiftPackageReference "sf-giant" */;
+			productName = "plugin:SFGiantBaker";
+		};
 		FA921699304F40C500300B2A /* OnPasteboardChange */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = FA921698304F40C500300B2A /* XCRemoteSwiftPackageReference "OnPasteboardChange" */;
