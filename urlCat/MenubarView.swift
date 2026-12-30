@@ -12,6 +12,7 @@ struct MenubarView: View {
     @Environment(\.openSettings) private var openSettings
     @Binding var cleaningEnabled:Bool
     let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String
+    let appBuild = Bundle.main.infoDictionary?["CFBundleVersion"] as? String
     let pasteboard = NSPasteboard.general
     let cleanList:[String] = ["si", "stkn", "utm_source"]
     let fixList:[String:String] = ["x.com":"ililx.com",
@@ -24,7 +25,7 @@ struct MenubarView: View {
                 cleaningEnabled.toggle()
             }
             Divider()
-            Text("Version \(appVersion ?? "unknown")")
+            Text("Version \(appVersion ?? "unknown") (\(appBuild ?? "unknown"))")
                 .font(.subheadline)
             Button("Show Settings"){
                 openSettings()

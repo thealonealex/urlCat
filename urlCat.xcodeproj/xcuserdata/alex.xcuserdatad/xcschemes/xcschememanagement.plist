@@ -4,10 +4,38 @@
 <dict>
 	<key>SchemeUserState</key>
 	<dict>
-		<key>urlCat.xcscheme_^#shared#^_</key>
+		<key>urlCat Dev.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>2</integer>
+		</dict>
+		<key>urlCat Release.xcscheme_^#shared#^_</key>
 		<dict>
 			<key>orderHint</key>
 			<integer>0</integer>
+		</dict>
+	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict>
+		<key>FA28683D30E53161004745A7</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>FA68AF73304EDC2600B1F2CC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>FA68AF80304EDC2700B1F2CC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>FA68AF8A304EDC2700B1F2CC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
 		</dict>
 	</dict>
 </dict>

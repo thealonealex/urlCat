@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="26px" viewBox="0 0 24 26" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Path</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Frame" transform="translate(-6, -5)" fill="color(display-p3 0.592 0.592 0.592)" stroke="color(display-p3 0.592 0.592 0.592)">
+            <path d="M9.5,6.25 C8.77552152,9.26003562 8.85885485,12.0100356 9.75,14.5 C8.5,16.5 2.25,30 18,30 C33.75,30 28.4881853,20.0552236 26.5,14.5 C27.6666667,11.6666667 27.6666667,8.91666667 26.5,6.25 C23.3333333,7.08333333 21,8.33333333 19.5,10 L16.75,10 C14.9166667,8.16666667 12.5,6.91666667 9.5,6.25 Z" id="Path"></path>
+        </g>
+    </g>
+</svg>

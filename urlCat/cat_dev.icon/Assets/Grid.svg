@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024px" height="1024px" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Grid</title>
+    <g id="Template---App-Icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.49750504">
+        <g id="Grid" stroke="color(display-p3 0.039 0.518 1.000)" stroke-width="2">
+            <line x1="1024" y1="0" x2="0" y2="1024" id="Diagonal"></line>
+            <line x1="1024" y1="1024" x2="0" y2="0" id="Diagonal"></line>
+            <line x1="1024" y1="512" x2="0" y2="512" id="Horizontal"></line>
+            <line x1="1024" y1="640" x2="0" y2="640" id="Horizontal"></line>
+            <line x1="1024" y1="768" x2="0" y2="768" id="Horizontal"></line>
+            <line x1="1024" y1="896" x2="0" y2="896" id="Horizontal"></line>
+            <line x1="1024" y1="384" x2="0" y2="384" id="Horizontal"></line>
+            <line x1="1024" y1="256" x2="0" y2="256" id="Horizontal"></line>
+            <line x1="1024" y1="128" x2="0" y2="128" id="Horizontal"></line>
+            <line x1="512" y1="0" x2="512" y2="1024" id="Vertical"></line>
+            <line x1="384" y1="1024" x2="384" y2="0" id="Vertical"></line>
+            <line x1="256" y1="1024" x2="256" y2="0" id="Vertical"></line>
+            <line x1="128" y1="1024" x2="128" y2="0" id="Vertical"></line>
+            <line x1="640" y1="1024" x2="640" y2="0" id="Vertical"></line>
+            <line x1="768" y1="1024" x2="768" y2="0" id="Vertical"></line>
+            <line x1="896" y1="1024" x2="896" y2="0" id="Vertical"></line>
+            <path d="M512,102 C738.437,102 922,285.563 922,512 C922,738.437 738.437,922 512,922 C285.563,922 102,738.437 102,512 C102,285.563 285.563,102 512,102 Z" id="Circle:-Large"></path>
+            <path d="M512,256 C653.385,256 768,370.615 768,512 C768,653.385 653.385,768 512,768 C370.615,768 256,653.385 256,512 C256,370.615 370.615,256 512,256 Z" id="Circle:-Medium"></path>
+            <path d="M512,410 C568.333,410 614,455.667 614,512 C614,568.333 568.333,614 512,614 C455.667,614 410,568.333 410,512 C410,455.667 455.667,410 512,410 Z" id="Circle:-Small"></path>
+        </g>
+    </g>
+</svg>
