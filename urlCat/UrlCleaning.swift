@@ -12,29 +12,30 @@ extension String{
         let originalLink = self
         let splitLink = originalLink.split(separator: "?")
         
-        //return the exact same url if there was not tracking at all
+        //return the same link if there was no ? seperator detected (no trackers found)
         if splitLink.count == 1{
             return originalLink
         }
         
         var splitArguments = splitLink[1].split(separator: "&")
-        
-        //check which arguments (like ?si) are in the cleanList and remove them from the url
         for cleanElement in cleanList {
-            for i in 0...(splitArguments.count - 1){
-                //not sure why but the index here is sometimes weird, this check fixes it
-                if splitArguments.count - 1 < i{
-                    continue
+            if (splitArguments.count == 1){
+                for i in 0...(splitArguments.count - 1){
+                    if splitArguments[i].starts(with: cleanElement){
+                        splitArguments.remove(at: i)
+                        break
+                    }
                 }
-                if splitArguments[i] .starts(with: cleanElement) || splitArguments[i].starts(with: "?\(cleanElement)") || splitArguments[i].starts(with: "&\(cleanElement)"){
-                    splitArguments.remove(at: i)
-                    continue
+            } else if !splitArguments.isEmpty{
+                if splitArguments[0].starts(with: cleanElement){
+                    splitArguments.remove(at: 0)
+                    break
                 }
             }
+            
         }
-        
-        //check to make sure ? exists if needed
-        if !splitArguments.isEmpty && !splitArguments[0].starts(with: "?"){
+        //add the removed ?
+        if !splitArguments.isEmpty{
             splitArguments[0] = "?\(splitArguments[0])"
         }
         

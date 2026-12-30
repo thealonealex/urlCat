@@ -1,0 +1,38 @@
+{
+  "configurations" : [
+    {
+      "id" : "7844C58F-FEE1-4109-9298-6C868D3AB31F",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : false,
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:urlCat.xcodeproj",
+      "identifier" : "FA28683D30E53161004745A7",
+      "name" : "urlCat dev"
+    },
+    "testInteropMode" : "complete"
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:urlCat.xcodeproj",
+        "identifier" : "FA68AF8A304EDC2700B1F2CC",
+        "name" : "urlCatUITests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:urlCat.xcodeproj",
+        "identifier" : "FA68AF80304EDC2700B1F2CC",
+        "name" : "urlCatTests"
+      }
+    }
+  ],
+  "version" : 1
+}

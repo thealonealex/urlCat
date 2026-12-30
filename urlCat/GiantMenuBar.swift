@@ -1,3 +1,5 @@
+//  Thanks to Morris Richman for writing the GiantMenuBar implementation!
+
 import AppKit
 import Combine
 import SFGiant

@@ -62,7 +62,7 @@ struct MenubarView: View {
 }
 
 #Preview {
-    @State var bool = true
-    @State var sparkles = false
+    @Previewable @State var sparkles = false
+    @Previewable @State var bool = true
     MenubarView(cleaningEnabled: $bool, presentSparkles: $sparkles)
 }
