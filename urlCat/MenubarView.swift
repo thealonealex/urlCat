@@ -17,6 +17,7 @@ struct MenubarView: View {
     let fixList:[String:String] = ["x.com":"ililx.com",
                                    "bsky.app":"fxbsky.app",
                                    "twitter.com": "ililx.com"]
+    @Binding var presentSparkles:Bool
     var body: some View {
         VStack {
             Button(cleaningEnabled ? "Disable url cleaning" : "Enable url cleaning"){
@@ -47,7 +48,11 @@ struct MenubarView: View {
                     print(cleanedClipboard)
                     pasteboard.clearContents()
                     pasteboard.writeObjects([NSString(string: cleanedClipboard)])
-                    BarNotificationCenter.shared.show(popupText: "Cleaned link", popupSymbol: "bubbles.and.sparkles.fill")
+                    //Show the user that it's been cleaned
+                    presentSparkles = true
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+                        presentSparkles = false
+                    }
                 }
             }
         }
@@ -57,5 +62,6 @@ struct MenubarView: View {
 
 #Preview {
     @State var bool = true
-    MenubarView(cleaningEnabled: $bool)
+    @State var sparkles = false
+    MenubarView(cleaningEnabled: $bool, presentSparkles: $sparkles)
 }

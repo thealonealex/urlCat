@@ -10,16 +10,16 @@ import SFGiant
 
 @main
 struct urlCatApp: App {
-    @State
-    var toggleState:Bool = true
+    @State var toggleState:Bool = true
+    @State var cleaned:Bool = false
     var body: some Scene {
         Settings{
             SettingsView()
         }
         
-        GiantMenuBarExtra("Menubar" ,icon: toggleState ? SFName(.clipboard(container: .wand.and.sparkles).fill) : SFName(.clipboard(container: .wand.and.sparkles).slash)) {
-            MenubarView(cleaningEnabled: $toggleState)
+        GiantMenuBarExtra("Menubar" ,icon: toggleState ? (cleaned ? SFName(.clipboard(container: .wand.and.sparkles).fill) : SFName(.clipboard(container: .cat).fill)) : SFName(.clipboard(container: .cat).slash)) {
+            MenubarView(cleaningEnabled: $toggleState, presentSparkles: $cleaned)
         }
-        .contentTransition(.symbolEffect(.replace.magic(fallback: .downUp)))
+        .contentTransition(.symbolEffect(.replace.magic(fallback: .replace)))
     }
 }
