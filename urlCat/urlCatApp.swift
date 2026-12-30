@@ -13,15 +13,13 @@ struct urlCatApp: App {
     @State
     var toggleState:Bool = true
     var body: some Scene {
-        MenuBarExtra {
-            MenubarView(cleaningEnabled: $toggleState)
-        } label: {
-            SFGiant(toggleState ? SFName(.clipboard(container: .wand.and.sparkles).fill) : SFName(.clipboard(container: .wand.and.sparkles).slash.fill))
-                .contentTransition(.symbolEffect(.replace))
-        }
-
         Settings{
             SettingsView()
         }
+        
+        GiantMenuBarExtra("Menubar" ,icon: toggleState ? SFName(.clipboard(container: .wand.and.sparkles).fill) : SFName(.clipboard(container: .wand.and.sparkles).slash)) {
+            MenubarView(cleaningEnabled: $toggleState)
+        }
+        .contentTransition(.symbolEffect(.replace.magic(fallback: .downUp)))
     }
 }
