@@ -14,10 +14,8 @@ struct MenubarView: View {
     let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String
     let appBuild = Bundle.main.infoDictionary?["CFBundleVersion"] as? String
     let pasteboard = NSPasteboard.general
-    let cleanList:[String] = ["si", "stkn", "utm_source"]
-    let fixList:[String:String] = ["x.com":"ililx.com",
-                                   "bsky.app":"fxbsky.app",
-                                   "twitter.com": "ililx.com"]
+    @Binding var cleanList:[String]
+    @Binding var fixList:[String:String]
     @Binding var presentSparkles:Bool
     var body: some View {
         VStack {
@@ -59,10 +57,4 @@ struct MenubarView: View {
         }
         .padding()
     }
-}
-
-#Preview {
-    @Previewable @State var sparkles = false
-    @Previewable @State var bool = true
-    MenubarView(cleaningEnabled: $bool, presentSparkles: $sparkles)
 }
