@@ -16,12 +16,12 @@ struct SettingsView: View {
     @State var presentPopover:Bool = false
     var body: some View {
         TabView{
-            Tab("General", systemImage: "gear"){
+            Tab("General", systemImage: "gearshape"){
                 Text("Come follow me into the dark")
                 Text("With your heart as the ark")
                 Text("Which shall shine you the way")
             }
-            Tab("Clean", systemImage: "bubbles.and.sparkles.fill"){
+            Tab("Clean", systemImage: "bubbles.and.sparkles"){
                 VStack{
                     HStack{
                         Text("Cleanable arguments")
